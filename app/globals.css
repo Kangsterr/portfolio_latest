@@ -263,3 +263,65 @@ footer .hand { font-family: var(--hand); font-size: 1.3rem; color: var(--ink); }
 .nb-link:hover { text-decoration: underline; }
 .repo-link { font-family: var(--mono); font-size: .8rem; color: var(--ink); text-decoration: none; border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: .4rem .9rem; white-space: nowrap; }
 a.obj.ticket { color: inherit; text-decoration: none; }
+
+/* ML notes */
+.crumb { font-family: var(--mono); font-size: .78rem; color: var(--muted); text-decoration: none; }
+.crumb:hover { color: var(--ink); }
+.notes-index { padding-block: 2rem 3rem; }
+.notes-hero { margin: 1.4rem 0 1rem; }
+.notes-hero h1, .note-page h1 { font-weight: 500; font-size: clamp(2rem, 5vw, 2.6rem); letter-spacing: -.02em; margin: 0; line-height: 1.15; text-wrap: balance; }
+.notes-hero .note { color: var(--muted); max-width: 40rem; margin: .6rem 0 0; }
+.notes-group { padding-block: 1.4rem 0; }
+.notes-group h2 { font-size: 1.15rem; margin-bottom: .8rem; }
+.notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .8rem; }
+.note-card { display: flex; flex-direction: column; gap: .4rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+.note-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.note-card h3 { margin: 0; font-weight: 500; font-size: 1.02rem; }
+.note-card p { margin: 0; color: var(--muted); font-size: .88rem; flex: 1; }
+.note-card span { font-family: var(--mono); font-size: .75rem; color: var(--b3); }
+
+.note-layout { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 2rem; padding-block: 2rem 3rem; align-items: start; }
+.note-side { position: sticky; top: 4.5rem; max-height: calc(100vh - 5.5rem); overflow-y: auto; font-size: .86rem; padding-right: .5rem; }
+.note-side .label { margin: 1.1rem 0 .3rem; }
+.note-side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
+.note-side a:not(.crumb) { color: var(--muted); text-decoration: none; display: block; padding: .15rem .5rem; border-radius: 6px; }
+.note-side a:not(.crumb):hover { color: var(--ink); }
+.note-side a[aria-current="page"] { color: var(--ink); background: color-mix(in srgb, var(--b1) 50%, transparent); }
+.crumb-phone { display: none; }
+.note-page { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(1.2rem, 4vw, 2.6rem); min-width: 0; }
+.note-summary { color: var(--muted); margin: .5rem 0 1.4rem; }
+@media (max-width: 860px) {
+  .note-layout { grid-template-columns: 1fr; padding-top: 1rem; }
+  .note-side { display: none; }
+  .crumb-phone { display: inline-block; margin-bottom: 1rem; }
+}
+
+.prose { font-size: 1rem; line-height: 1.7; max-width: 46rem; }
+.prose > :first-child { margin-top: 0; }
+.prose h2 { font-size: 1.4rem; margin: 2.2rem 0 .6rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.prose h3 { font-weight: 500; font-size: 1.1rem; margin: 1.6rem 0 .4rem; }
+.prose p, .prose ul, .prose ol { margin: .7rem 0; }
+.prose ul, .prose ol { padding-left: 1.3rem; }
+.prose li { margin: .25rem 0; }
+.prose li > ul, .prose li > ol { margin: .25rem 0; }
+.prose strong { font-weight: 600; }
+.prose a { color: var(--b3); }
+.prose code { font-family: var(--mono); font-size: .86em; background: color-mix(in srgb, var(--b1) 30%, transparent); padding: .08em .35em; border-radius: 4px; }
+.prose pre { background: #f4f3ef; border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem; overflow-x: auto; font-size: .84rem; line-height: 1.55; }
+.prose pre code { background: none; padding: 0; font-size: inherit; }
+.prose blockquote { margin: 1rem 0; padding: .7rem 1rem; border-left: 3px solid var(--b3); background: color-mix(in srgb, var(--b1) 22%, transparent); border-radius: 0 8px 8px 0; }
+.prose blockquote p { margin: .2rem 0; }
+.prose img { display: block; max-width: 100%; height: auto; margin: 1rem 0; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.table-scroll { overflow-x: auto; margin: 1rem 0; }
+.prose table { border-collapse: collapse; font-size: .9rem; min-width: 100%; }
+.prose th, .prose td { border: 1px solid var(--line); padding: .45rem .7rem; text-align: left; vertical-align: top; }
+.prose th { background: #f4f3ef; font-weight: 500; }
+.note-pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.note-pager a { text-decoration: none; display: flex; flex-direction: column; font-size: .95rem; max-width: 48%; }
+.note-pager a.nx { text-align: right; margin-left: auto; }
+.note-pager small { font-family: var(--mono); font-size: .7rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+
+/* ML notes card on the landing page */
+.nb-wide { grid-column: 1 / -1; }
+.nb-wide .nb-body { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.nb-wide .nb-text { display: grid; gap: .6rem; max-width: 40rem; }

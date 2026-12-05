@@ -6,8 +6,8 @@ export default function InterviewPrep() {
         <div className="head">
           <div>
             <p className="label">Interview prep</p>
-            <h2>Python practice for data science interviews.</h2>
-            <p className="note">The notebooks I use to prepare, shared free. A cheatsheet of the Python that comes up most, and a graded problem set with worked solutions.</p>
+            <h2>Notes and practice for data science interviews.</h2>
+            <p className="note">What I use to prepare, shared free: a Python cheatsheet, a graded problem set with worked solutions, and my machine learning notes.</p>
           </div>
           <a className="repo-link" href="https://github.com/Kangsterr/Data-science-Interview-prep">View repo on GitHub →</a>
         </div>
@@ -37,6 +37,17 @@ export default function InterviewPrep() {
                 <li>Minimum-length subarray with sum ≥ target <em>medium-hard</em></li>
               </ul>
               <a className="nb-link" href="https://github.com/Kangsterr/Data-science-Interview-prep/blob/main/Python_practice.ipynb">Open notebook →</a>
+            </div>
+          </article>
+          <article className="nb nb-wide">
+            <div className="nb-bar"><i /><i /><i /><span>notes/machine-learning</span></div>
+            <div className="nb-body">
+              <div className="nb-text">
+                <h3>Machine learning notes</h3>
+                <p>25 topics, from linear regression and tree ensembles to evaluation metrics and putting a model in production, written the way I&apos;d explain them in an interview.</p>
+                <div className="chips"><span>regression</span><span>classification</span><span>trees &amp; boosting</span><span>unsupervised</span><span>metrics</span><span>time series</span><span>production</span></div>
+              </div>
+              <a className="nb-link" href="/notes/ml">Read the notes →</a>
             </div>
           </article>
         </div>
