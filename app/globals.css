@@ -145,14 +145,14 @@ h1 { font-family: var(--hand); font-weight: 500; font-size: clamp(3rem, 7vw, 5re
 
 /* 11 stamp */
 .stamp { right: 5%; top: 78%; --r: 6deg; width: 104px; background: var(--card); padding: 5px; box-shadow: var(--shadow); outline: 3px dotted var(--card); outline-offset: 1px; }
-.stamp div { background: var(--b4); color: #fff; height: 74px; padding: 6px; font-family: var(--mono); font-size: .55rem; display: flex; flex-direction: column; justify-content: space-between; }
-.stamp svg { width: 100%; height: 30px; }
+.stamp div { background: var(--b4); color: #fff; height: 84px; padding: 6px; font-family: var(--mono); font-size: .55rem; display: flex; flex-direction: column; justify-content: space-between; }
+.stamp svg { width: 100%; height: 46px; display: block; }
 
 .sticky { --r: 3deg; width: 150px; background: var(--sticky); color: var(--sticky-ink); padding: .9rem .8rem 1rem; font-family: var(--hand); font-size: 1.05rem; line-height: 1.15; box-shadow: var(--shadow); }
 /* cluster layout, like a desk seen from above */
 .desk { max-width: 1060px; margin-inline: auto; height: 640px; }
-.desk .obj { transform: rotate(var(--r, 0deg)) scale(.86); }
-.desk .obj:hover { transform: rotate(0deg) translateY(-4px) scale(.92); }
+.desk .obj { --s: .86; transform: rotate(var(--r, 0deg)) scale(var(--s)); }
+.desk .obj:hover { transform: rotate(0deg) translateY(-4px) scale(calc(var(--s) + .06)); }
 .desk .badge.jpm { left: 5%; top: 2%; }
 .desk .badge.aws { left: calc(5% + 126px); top: 4%; }
 .desk .cell { left: 31%; top: 5%; width: 230px; }
@@ -171,7 +171,7 @@ h1 { font-family: var(--hand); font-weight: 500; font-size: clamp(3rem, 7vw, 5re
   .desk .obj.obj { position: relative; inset: auto; }
   .cell { width: min(260px, 100%); }
   .heat, .eda, .stamp, .folder { display: none; }
-  .desk .obj { transform: rotate(var(--r, 0deg)); }
+  .desk .obj { --s: 1; }
   .polaroid { width: 170px; }
   .badge { width: 130px; }
 }
@@ -221,3 +221,21 @@ h2 { font-weight: 500; font-size: clamp(1.6rem, 3.4vw, 1.9rem); letter-spacing: 
 
 footer .wrap { padding-block: 2rem 3rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
 footer .hand { font-family: var(--hand); font-size: 1.3rem; color: var(--ink); }
+
+/* ---- drop-in options ---- */
+.desk.play .obj { animation-duration: .75s; animation-fill-mode: backwards; animation-delay: calc(var(--i) * 140ms + 150ms); }
+.desk.play-a .obj { animation-name: dropA; animation-timing-function: cubic-bezier(.3,.7,.4,1); }
+@keyframes dropA {
+  0% { transform: translateY(-110vh) rotate(var(--r)) scale(var(--s)); }
+  70% { transform: translateY(10px) rotate(var(--r)) scale(var(--s)); }
+  85% { transform: translateY(-5px) rotate(var(--r)) scale(var(--s)); }
+  100% { transform: translateY(0) rotate(var(--r)) scale(var(--s)); }
+}
+@media (prefers-reduced-motion: reduce) { .desk.play .obj { animation: none; } }
+
+/* ---- layout options (9 cards) ---- */
+.desk.lb .badge.jpm { left: 5%; top: 2%; } .desk.lb .badge.aws { left: calc(5% + 126px); top: 4%; }
+.desk.lb .cell { left: 38%; top: 3%; } .desk.lb .polaroid { right: 4%; left: auto; top: 1%; }
+.desk.lb .photo { left: 3%; top: 50%; } .desk.lb .cork { right: 3%; left: auto; top: 44%; }
+.desk.lb .sticky { left: 23%; top: 76%; } .desk.lb .ticket { left: 45%; right: auto; top: 78%; } .desk.lb .stamp { right: 5%; left: auto; top: 77%; }
+@media (max-width: 900px) { .desk.lb .obj.obj.obj { left: auto; right: auto; top: auto; } }
