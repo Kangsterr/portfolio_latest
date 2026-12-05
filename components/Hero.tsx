@@ -44,14 +44,14 @@ export default function Hero() {
           <figcaption className="cap">anomaly detection, $38M saved</figcaption>
         </figure>
 
-        <div className="obj ticket" aria-label="Interview prep ticket" style={{ ["--i" as string]: 3 }}>
+        <a className="obj ticket" href="#prep" aria-label="Interview prep ticket" style={{ ["--i" as string]: 3 }}>
           <div className="stub">ADMIT ONE</div>
           <div className="body">
             <div className="t">Interview prep, free</div>
-            <div className="k">SQL · STATS · ML · CASE STUDIES</div>
+            <div className="k">PYTHON · CHEATSHEET · 29 PROBLEMS</div>
           </div>
           <div className="code" />
-        </div>
+        </a>
 
 
         <div className="obj cork" aria-label="Pinned charts" style={{ ["--i" as string]: 4 }}>

@@ -1,0 +1,46 @@
+// Interview prep section. Content comes from github.com/Kangsterr/Data-science-Interview-prep.
+export default function InterviewPrep() {
+  return (
+    <section id="prep">
+      <div className="wrap">
+        <div className="head">
+          <div>
+            <p className="label">Interview prep</p>
+            <h2>Python practice for data science interviews.</h2>
+            <p className="note">The notebooks I use to prepare, shared free. A cheatsheet of the Python that comes up most, and a graded problem set with worked solutions.</p>
+          </div>
+          <a className="repo-link" href="https://github.com/Kangsterr/Data-science-Interview-prep">View repo on GitHub →</a>
+        </div>
+        <div className="prep-grid">
+          <article className="nb">
+            <div className="nb-bar"><i /><i /><i /><span>Python_cheatsheet_cleaned.ipynb</span></div>
+            <div className="nb-body">
+              <h3>Python cheatsheet</h3>
+              <p>Quick-reference patterns with runnable examples, for the night before an interview.</p>
+              <div className="chips"><span>dictionaries</span><span>lists &amp; slicing</span><span>string formatting</span><span>list comprehensions</span><span>range loops</span><span>recursion</span><span>lambdas</span><span>arrays</span><span>nested dicts</span></div>
+              <a className="nb-link" href="https://github.com/Kangsterr/Data-science-Interview-prep/blob/main/Python_cheatsheet_cleaned.ipynb">Open notebook →</a>
+            </div>
+          </article>
+          <article className="nb">
+            <div className="nb-bar"><i /><i /><i /><span>Python_practice.ipynb</span></div>
+            <div className="nb-body">
+              <h3>Practice problems</h3>
+              <p>24 graded problems plus 5 mock interview questions, each with a worked solution.</p>
+              <div className="diff-bar" role="img" aria-label="10 easy, 12 medium, 2 medium-hard">
+                <span style={{ flex: 10, background: "var(--b1)" }} /><span style={{ flex: 12, background: "var(--b3)" }} /><span style={{ flex: 2, background: "var(--b4)" }} />
+              </div>
+              <div className="diff-legend"><span><i style={{ background: "var(--b1)" }}></i>10 easy</span><span><i style={{ background: "var(--b3)" }}></i>12 medium</span><span><i style={{ background: "var(--b4)" }}></i>2 medium-hard</span></div>
+              <ul>
+                <li>Group anagrams <em>medium</em></li>
+                <li>Merge two sorted lists <em>medium</em></li>
+                <li>Flatten nested JSON into rows <em>medium</em></li>
+                <li>Minimum-length subarray with sum ≥ target <em>medium-hard</em></li>
+              </ul>
+              <a className="nb-link" href="https://github.com/Kangsterr/Data-science-Interview-prep/blob/main/Python_practice.ipynb">Open notebook →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  );
+}

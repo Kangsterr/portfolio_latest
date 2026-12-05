@@ -1,9 +1,10 @@
 import Hero from "@/components/Hero";
 import CareerChart from "@/components/CareerChart";
+import InterviewPrep from "@/components/InterviewPrep";
 
 const teasers = [
   { label: "Projects", title: "Recipes and experiments.", body: "End-to-end projects with the question, the data, the model and what it changed.", go: "View all →" },
-  { label: "Interview prep", title: "What I wish I'd had.", body: "SQL drills, statistics refreshers, ML theory and product case studies for data roles.", go: "Start studying →" },
+  { label: "Interview prep", title: "What I wish I'd had.", body: "A Python cheatsheet and 29 practice problems with solutions, free on GitHub.", go: "Start studying →", href: "#prep" },
   { label: "Resume", title: "The one-page version.", body: "Quant research at JPMorgan Chase, analytics and data science at AWS, and an M.S. in Business Analytics from UT Dallas.", go: "Read resume →" },
 ];
 
@@ -16,7 +17,7 @@ export default function Home() {
           <ul>
             <li><a href="#career">Career</a></li>
             <li><a href="#explore">Projects</a></li>
-            <li><a href="#explore">Interview prep</a></li>
+            <li><a href="#prep">Interview prep</a></li>
             <li><a href="#explore">Resume</a></li>
           </ul>
           <a className="pill" href="#explore">Resume</a>
@@ -38,6 +39,8 @@ export default function Home() {
         </div>
       </section>
 
+      <InterviewPrep />
+
       <section id="explore">
         <div className="wrap">
           <div className="head">
@@ -49,7 +52,7 @@ export default function Home() {
           </div>
           <div className="teasers">
             {teasers.map((t) => (
-              <a className="teaser" href="#explore" key={t.label}>
+              <a className="teaser" href={"href" in t ? t.href : "#explore"} key={t.label}>
                 <p className="label" style={{ margin: 0 }}>{t.label}</p>
                 <h3>{t.title}</h3>
                 <p>{t.body}</p>
