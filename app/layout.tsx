@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 export const metadata: Metadata = {
   title: "Harkirat Kaur · Data Scientist",
   description:
-    "Quant research at JPMorgan Chase, data science at AWS. Projects, resume and free interview prep for data roles.",
+    "Quant research at JPMorgan Chase, data science at AWS. Projects, resume and free data science foundations material.",
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };

@@ -5,7 +5,7 @@ export default function InterviewPrep() {
       <div className="wrap">
         <div className="head">
           <div>
-            <p className="label">Interview prep</p>
+            <p className="label">Data science foundations</p>
             <h2>Material and practice for data science interviews.</h2>
             <p className="note">What I use to prepare, shared free: a Python cheatsheet, a graded problem set with worked solutions, and my machine learning and deep learning material.</p>
           </div>

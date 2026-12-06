@@ -4,7 +4,7 @@ import InterviewPrep from "@/components/InterviewPrep";
 
 const teasers = [
   { label: "Projects", title: "Recipes and experiments.", body: "End-to-end projects with the question, the data, the model and what it changed.", go: "View all →" },
-  { label: "Interview prep", title: "What I wish I'd had.", body: "Material on 25 machine learning and 26 deep learning topics, plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
+  { label: "Data science foundations", title: "What I wish I'd had.", body: "Material on 25 machine learning and 26 deep learning topics, plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
   { label: "Resume", title: "The one-page version.", body: "Quant research at JPMorgan Chase, analytics and data science at AWS, and an M.S. in Business Analytics from UT Dallas.", go: "Read resume →" },
 ];
 
@@ -17,7 +17,7 @@ export default function Home() {
           <ul>
             <li><a href="#career">Career</a></li>
             <li><a href="#explore">Projects</a></li>
-            <li><a href="#prep">Interview prep</a></li>
+            <li><a href="#prep">Data science foundations</a></li>
           </ul>
           <a className="pill" href="#explore">Resume</a>
         </div>
@@ -31,7 +31,6 @@ export default function Home() {
             <div>
               <p className="label">Career</p>
               <h2>Career progression.</h2>
-              <p className="note">Each bar is one role, drawn to scale on a shared timeline, so the length shows how long I spent there.</p>
             </div>
           </div>
           <CareerChart />

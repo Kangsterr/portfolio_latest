@@ -20,7 +20,7 @@ export default function NotePage({ id, slug }: { id: Collection["id"]; slug: str
       <SiteNav />
       <main className="wrap note-layout">
         <aside className="note-side" aria-label="All topics">
-          <a className="crumb" href="/#prep">← Interview prep</a>
+          <a className="crumb" href="/#prep">← Data science foundations</a>
           {groupedNotes(id).map((g) => (
             <div key={g.group}>
               <p className="label">{g.group}</p>
@@ -36,7 +36,7 @@ export default function NotePage({ id, slug }: { id: Collection["id"]; slug: str
           <a className="side-other" href={`/notes/${other.id}`}>{other.name} material →</a>
         </aside>
         <article className="note-page">
-          <a className="crumb crumb-phone" href="/#prep">← Interview prep</a>
+          <a className="crumb crumb-phone" href="/#prep">← Data science foundations</a>
           <details className="topics-phone">
             <summary>{c.name} · all {all.length} topics</summary>
             {groupedNotes(id).map((g) => (

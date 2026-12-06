@@ -6,7 +6,7 @@ export default function SiteNav() {
         <ul>
           <li><a href="/#career">Career</a></li>
           <li><a href="/#explore">Projects</a></li>
-          <li><a href="/#prep">Interview prep</a></li>
+          <li><a href="/#prep">Data science foundations</a></li>
         </ul>
         <a className="pill" href="/#explore">Resume</a>
       </div>

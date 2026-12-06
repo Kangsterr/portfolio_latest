@@ -44,10 +44,10 @@ export default function Hero() {
           <figcaption className="cap">anomaly detection, $38M saved</figcaption>
         </figure>
 
-        <a className="obj ticket" href="#prep" aria-label="Interview prep ticket" style={{ ["--i" as string]: 3 }}>
+        <a className="obj ticket" href="#prep" aria-label="Data science foundations ticket" style={{ ["--i" as string]: 3 }}>
           <div className="stub">ADMIT ONE</div>
           <div className="body">
-            <div className="t">Interview prep, free</div>
+            <div className="t">Data science foundations, free</div>
             <div className="k">PYTHON · CHEATSHEET · 29 PROBLEMS</div>
           </div>
           <div className="code" />
