@@ -12,7 +12,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const note = getNote("dl", (await params).slug);
-  return note ? { title: `${note.title} · DL notes · Harkirat Kaur`, description: note.summary } : {};
+  return note ? { title: `${note.title} · DL material · Harkirat Kaur`, description: note.summary } : {};
 }
 
 export default async function Page({ params }: Props) {

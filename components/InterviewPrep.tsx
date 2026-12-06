@@ -6,8 +6,8 @@ export default function InterviewPrep() {
         <div className="head">
           <div>
             <p className="label">Interview prep</p>
-            <h2>Notes and practice for data science interviews.</h2>
-            <p className="note">What I use to prepare, shared free: a Python cheatsheet, a graded problem set with worked solutions, and my machine learning and deep learning notes.</p>
+            <h2>Material and practice for data science interviews.</h2>
+            <p className="note">What I use to prepare, shared free: a Python cheatsheet, a graded problem set with worked solutions, and my machine learning and deep learning material.</p>
           </div>
           <a className="repo-link" href="https://github.com/Kangsterr/Data-science-Interview-prep">View repo on GitHub →</a>
         </div>
@@ -40,25 +40,25 @@ export default function InterviewPrep() {
             </div>
           </article>
           <article className="nb nb-wide">
-            <div className="nb-bar"><i /><i /><i /><span>notes/machine-learning</span></div>
+            <div className="nb-bar"><i /><i /><i /><span>material/machine-learning</span></div>
             <div className="nb-body">
               <div className="nb-text">
-                <h3>Machine learning notes</h3>
+                <h3>Machine learning material</h3>
                 <p>25 topics, from linear regression and tree ensembles to evaluation metrics and putting a model in production, written the way I&apos;d explain them in an interview.</p>
                 <div className="chips"><span>regression</span><span>classification</span><span>trees &amp; boosting</span><span>unsupervised</span><span>metrics</span><span>time series</span><span>production</span></div>
               </div>
-              <a className="nb-link" href="/notes/ml">Read the notes →</a>
+              <a className="nb-link" href="/notes/ml">Read the material →</a>
             </div>
           </article>
           <article className="nb nb-wide">
-            <div className="nb-bar"><i /><i /><i /><span>notes/deep-learning</span></div>
+            <div className="nb-bar"><i /><i /><i /><span>material/deep-learning</span></div>
             <div className="nb-body">
               <div className="nb-text">
-                <h3>Deep learning notes</h3>
+                <h3>Deep learning material</h3>
                 <p>26 topics, from backpropagation and weight initialization to optimizers, CNNs, LSTMs and autoencoders, with my own diagrams and worked examples.</p>
                 <div className="chips"><span>backprop</span><span>activations</span><span>training problems</span><span>optimizers</span><span>CNNs</span><span>RNNs &amp; LSTMs</span><span>autoencoders</span></div>
               </div>
-              <a className="nb-link" href="/notes/dl">Read the notes →</a>
+              <a className="nb-link" href="/notes/dl">Read the material →</a>
             </div>
           </article>
         </div>

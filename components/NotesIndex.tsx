@@ -13,7 +13,7 @@ export default function NotesIndex({ id }: { id: Collection["id"] }) {
         <a className="crumb" href="/#prep">← Interview prep</a>
         <header className="notes-hero">
           <p className="label">Interview prep · {count} topics</p>
-          <h1>{c.name} notes.</h1>
+          <h1>{c.name} material.</h1>
           <p className="note">{c.intro}</p>
         </header>
         {groups.map((g) => (
@@ -32,7 +32,7 @@ export default function NotesIndex({ id }: { id: Collection["id"] }) {
         ))}
         <a className="notes-other" href={`/notes/${other.id}`}>
           <small>Also in interview prep</small>
-          {other.name} notes →
+          {other.name} material →
         </a>
       </main>
       <footer>

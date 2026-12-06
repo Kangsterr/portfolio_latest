@@ -4,7 +4,7 @@ import InterviewPrep from "@/components/InterviewPrep";
 
 const teasers = [
   { label: "Projects", title: "Recipes and experiments.", body: "End-to-end projects with the question, the data, the model and what it changed.", go: "View all →" },
-  { label: "Interview prep", title: "What I wish I'd had.", body: "Notes on 25 machine learning and 26 deep learning topics, plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
+  { label: "Interview prep", title: "What I wish I'd had.", body: "Material on 25 machine learning and 26 deep learning topics, plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
   { label: "Resume", title: "The one-page version.", body: "Quant research at JPMorgan Chase, analytics and data science at AWS, and an M.S. in Business Analytics from UT Dallas.", go: "Read resume →" },
 ];
 
@@ -18,8 +18,8 @@ export default function Home() {
             <li><a href="#career">Career</a></li>
             <li><a href="#explore">Projects</a></li>
             <li><a href="#prep">Interview prep</a></li>
-            <li><a href="/notes/ml">ML notes</a></li>
-            <li><a href="/notes/dl">DL notes</a></li>
+            <li><a href="/notes/ml">ML material</a></li>
+            <li><a href="/notes/dl">DL material</a></li>
           </ul>
           <a className="pill" href="#explore">Resume</a>
         </div>
@@ -47,7 +47,7 @@ export default function Home() {
           <div className="head">
             <div>
               <p className="label">Explore</p>
-              <h2>Notebooks, notes and the paper trail.</h2>
+              <h2>Notebooks, material and the paper trail.</h2>
             </div>
             <span className="ph">pages coming next</span>
           </div>

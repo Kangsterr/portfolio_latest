@@ -14,7 +14,7 @@ export type Note = {
 export type Collection = {
   id: "ml" | "dl";
   name: string; // "Machine learning"
-  short: string; // "ML notes"
+  short: string; // "ML material"
   intro: string;
   groups: string[];
 };
@@ -23,14 +23,14 @@ export const COLLECTIONS: Record<Collection["id"], Collection> = {
   ml: {
     id: "ml",
     name: "Machine learning",
-    short: "ML notes",
-    intro: "The notes I keep for data science interviews: how each model works, its assumptions, the knobs that matter, and the answers I'd give out loud.",
+    short: "ML material",
+    intro: "The material I keep for data science interviews: how each model works, its assumptions, the knobs that matter, and the answers I'd give out loud.",
     groups: ["Foundations", "Regression", "Classification", "Trees and ensembles", "Unsupervised", "Evaluation", "Time series", "Practice"],
   },
   dl: {
     id: "dl",
     name: "Deep learning",
-    short: "DL notes",
+    short: "DL material",
     intro: "From a single neuron to LSTMs and autoencoders: how networks learn, what goes wrong in training, the optimizers that fix it, and the architectures for images and sequences.",
     groups: ["Neural network basics", "Training problems", "Optimizers", "Computer vision", "Sequence models"],
   },
