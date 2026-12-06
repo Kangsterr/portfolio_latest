@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import NotesIndex from "@/components/NotesIndex";
+import NotePage from "@/components/NotePage";
+import { getNotes } from "@/lib/notes";
 
 export const metadata: Metadata = {
   title: "Deep learning material · Harkirat Kaur",
@@ -7,5 +8,6 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <NotesIndex id="dl" />;
+  // Opening the material lands on its first topic, in the reading view.
+  return <NotePage id="dl" slug={getNotes("dl")[0].slug} />;
 }

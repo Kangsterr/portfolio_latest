@@ -12,29 +12,45 @@ export default function NotePage({ id, slug }: { id: Collection["id"]; slug: str
   const i = all.findIndex((n) => n.slug === slug);
   const prev = all[i - 1];
   const next = all[i + 1];
-  const back = <>← All {c.short}</>;
+  const href = (s: string) => (s === all[0].slug ? `/notes/${id}` : `/notes/${id}/${s}`);
+  const other = COLLECTIONS[id === "ml" ? "dl" : "ml"];
 
   return (
     <>
       <SiteNav />
       <main className="wrap note-layout">
         <aside className="note-side" aria-label="All topics">
-          <a className="crumb" href={`/notes/${id}`}>{back}</a>
+          <a className="crumb" href="/#prep">← Interview prep</a>
           {groupedNotes(id).map((g) => (
             <div key={g.group}>
               <p className="label">{g.group}</p>
               <ul>
                 {g.notes.map((n) => (
                   <li key={n.slug}>
-                    <a href={`/notes/${id}/${n.slug}`} aria-current={n.slug === slug ? "page" : undefined}>{n.title}</a>
+                    <a href={href(n.slug)} aria-current={n.slug === slug ? "page" : undefined}>{n.title}</a>
                   </li>
                 ))}
               </ul>
             </div>
           ))}
+          <a className="side-other" href={`/notes/${other.id}`}>{other.name} material →</a>
         </aside>
         <article className="note-page">
-          <a className="crumb crumb-phone" href={`/notes/${id}`}>{back}</a>
+          <a className="crumb crumb-phone" href="/#prep">← Interview prep</a>
+          <details className="topics-phone">
+            <summary>{c.name} · all {all.length} topics</summary>
+            {groupedNotes(id).map((g) => (
+              <div key={g.group}>
+                <p className="label">{g.group}</p>
+                <ul>
+                  {g.notes.map((n) => (
+                    <li key={n.slug}><a href={href(n.slug)} aria-current={n.slug === slug ? "page" : undefined}>{n.title}</a></li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+            <a className="side-other" href={`/notes/${other.id}`}>{other.name} material →</a>
+          </details>
           <p className="label">{note.group}</p>
           <h1>{note.title}</h1>
           <p className="note-summary">{note.summary}</p>
@@ -51,8 +67,8 @@ export default function NotePage({ id, slug }: { id: Collection["id"]; slug: str
             </ReactMarkdown>
           </div>
           <div className="note-pager">
-            {prev ? <a href={`/notes/${id}/${prev.slug}`}><small>Previous</small>{prev.title}</a> : <span />}
-            {next ? <a className="nx" href={`/notes/${id}/${next.slug}`}><small>Next</small>{next.title}</a> : <span />}
+            {prev ? <a href={href(prev.slug)}><small>Previous</small>{prev.title}</a> : <span />}
+            {next ? <a className="nx" href={href(next.slug)}><small>Next</small>{next.title}</a> : <span />}
           </div>
         </article>
       </main>
