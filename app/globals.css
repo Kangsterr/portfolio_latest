@@ -336,6 +336,7 @@ a.obj.ticket { color: inherit; text-decoration: none; }
 .topics-phone a[aria-current="page"] { color: var(--ink); background: color-mix(in srgb, var(--b1) 50%, transparent); }
 .topics-phone .side-other { display: block; margin-top: 1rem; padding-top: .7rem; border-top: 1px solid var(--line); font-family: var(--mono); font-size: .75rem; color: var(--b3); text-decoration: none; }
 @media (max-width: 860px) { .topics-phone { display: block; } }
+.side-other + .side-other { margin-top: .45rem !important; padding-top: 0 !important; border-top: 0 !important; }
 /* Data science foundations: list with filter chips */
 .ds-list { max-width: 46rem; }
 .ds-filters { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1.4rem; }

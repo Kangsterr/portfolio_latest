@@ -12,7 +12,7 @@ export type Note = {
 };
 
 export type Collection = {
-  id: "ml" | "dl";
+  id: "ml" | "dl" | "stats";
   name: string; // "Machine learning"
   short: string; // "ML material"
   intro: string;
@@ -33,6 +33,13 @@ export const COLLECTIONS: Record<Collection["id"], Collection> = {
     short: "DL material",
     intro: "From a single neuron to LSTMs and autoencoders: how networks learn, what goes wrong in training, the optimizers that fix it, and the architectures for images and sequences.",
     groups: ["Neural network basics", "Training problems", "Optimizers", "Computer vision", "Sequence models"],
+  },
+  stats: {
+    id: "stats",
+    name: "Statistics",
+    short: "Stats material",
+    intro: "The statistics that comes up again and again: probability, distributions, hypothesis tests and when to use each one, regression assumptions, sampling and time series.",
+    groups: ["Foundations", "Probability", "Distributions", "Hypothesis testing", "Regression", "Experiments and sampling", "Time series"],
   },
 };
 

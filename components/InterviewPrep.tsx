@@ -1,6 +1,6 @@
 "use client";
 // Data science foundations section (anchor #prep). Notebooks come from github.com/Kangsterr/Data-science-Interview-prep;
-// material pages live at /notes/ml and /notes/dl.
+// material pages live at /notes/ml, /notes/dl and /notes/stats.
 import { useState } from "react";
 
 type Kind = "Notebook" | "Material";
@@ -20,6 +20,14 @@ const ITEMS: { title: string; desc: string; kind: Kind; href: string; color: str
     href: "/notes/dl",
     color: "#1f3f8a",
     icon: <><circle cx="6" cy="7" r="1.6" /><circle cx="6" cy="17" r="1.6" /><circle cx="18" cy="12" r="1.6" /><path d="M7.5 7.6l9 3.8M7.5 16.4l9-3.8" /></>,
+  },
+  {
+    title: "Statistics",
+    desc: "22 topics, from probability and distributions to hypothesis tests, regression assumptions and time series.",
+    kind: "Material",
+    href: "/notes/stats",
+    color: "#7a2e3b",
+    icon: <><path d="M3 19h18" /><path d="M4 18c3 0 4-11 8-11s5 11 8 11" /></>,
   },
   {
     title: "Python cheatsheet",

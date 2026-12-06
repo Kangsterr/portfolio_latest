@@ -13,7 +13,7 @@ export default function NotePage({ id, slug }: { id: Collection["id"]; slug: str
   const prev = all[i - 1];
   const next = all[i + 1];
   const href = (s: string) => (s === all[0].slug ? `/notes/${id}` : `/notes/${id}/${s}`);
-  const other = COLLECTIONS[id === "ml" ? "dl" : "ml"];
+  const others = Object.values(COLLECTIONS).filter((o) => o.id !== id);
 
   return (
     <>
@@ -33,7 +33,7 @@ export default function NotePage({ id, slug }: { id: Collection["id"]; slug: str
               </ul>
             </div>
           ))}
-          <a className="side-other" href={`/notes/${other.id}`}>{other.name} material →</a>
+          {others.map((o) => <a key={o.id} className="side-other" href={`/notes/${o.id}`}>{o.name} material →</a>)}
         </aside>
         <article className="note-page">
           <a className="crumb crumb-phone" href="/#prep">← Data science foundations</a>
@@ -49,7 +49,7 @@ export default function NotePage({ id, slug }: { id: Collection["id"]; slug: str
                 </ul>
               </div>
             ))}
-            <a className="side-other" href={`/notes/${other.id}`}>{other.name} material →</a>
+            {others.map((o) => <a key={o.id} className="side-other" href={`/notes/${o.id}`}>{o.name} material →</a>)}
           </details>
           <p className="label">{note.group}</p>
           <h1>{note.title}</h1>
