@@ -4,7 +4,7 @@ import InterviewPrep from "@/components/InterviewPrep";
 
 const teasers = [
   { label: "Projects", title: "Recipes and experiments.", body: "End-to-end projects with the question, the data, the model and what it changed.", go: "View all →" },
-  { label: "Data science foundations", title: "What I wish I'd had.", body: "Material on machine learning (25 topics), deep learning (26) and statistics (22), plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
+  { label: "Data science foundations", title: "What I wish I'd had.", body: "Material on machine learning (25 topics), deep learning (26), statistics (22) and A/B testing (13), plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
   { label: "Resume", title: "The one-page version.", body: "Quant research at JPMorgan Chase, analytics and data science at AWS, and an M.S. in Business Analytics from UT Dallas.", go: "Read resume →" },
 ];
 

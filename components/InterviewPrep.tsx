@@ -30,6 +30,14 @@ const ITEMS: { title: string; desc: string; kind: Kind; href: string; color: str
     icon: <><path d="M3 19h18" /><path d="M4 18c3 0 4-11 8-11s5 11 8 11" /></>,
   },
   {
+    title: "A/B testing",
+    desc: "13 topics on running experiments: metrics, hypotheses, sample size, randomization, threats to validity and practice cases.",
+    kind: "Material",
+    href: "/notes/ab",
+    color: "#2f5d50",
+    icon: <><rect x="3" y="5" width="7.5" height="14" rx="1.5" /><rect x="13.5" y="5" width="7.5" height="14" rx="1.5" /><path d="M5.5 15l1.5-6 1.5 6M6 13h2M16 9h1.8a1.5 1.5 0 010 3H16zm0 3h2.2a1.5 1.5 0 010 3H16z" /></>,
+  },
+  {
     title: "Python cheatsheet",
     desc: "Quick-reference patterns with runnable examples, for the night before an interview.",
     kind: "Notebook",

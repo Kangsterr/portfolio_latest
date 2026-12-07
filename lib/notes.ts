@@ -12,7 +12,7 @@ export type Note = {
 };
 
 export type Collection = {
-  id: "ml" | "dl" | "stats";
+  id: "ml" | "dl" | "stats" | "ab";
   name: string; // "Machine learning"
   short: string; // "ML material"
   intro: string;
@@ -40,6 +40,13 @@ export const COLLECTIONS: Record<Collection["id"], Collection> = {
     short: "Stats material",
     intro: "The statistics that comes up again and again: probability, distributions, hypothesis tests and when to use each one, regression assumptions, sampling and time series.",
     groups: ["Foundations", "Probability", "Distributions", "Hypothesis testing", "Regression", "Experiments and sampling", "Time series"],
+  },
+  ab: {
+    id: "ab",
+    name: "A/B testing",
+    short: "A/B material",
+    intro: "How to design, size, run and read an online experiment, and how to talk through one in a product interview: metrics, hypotheses, power, randomization and the things that quietly break a test.",
+    groups: ["Framework", "Metrics", "Experiment design", "Threats", "Practice"],
   },
 };
 
