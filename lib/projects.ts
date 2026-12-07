@@ -2,7 +2,8 @@
 export type Project = {
   slug: string;
   title: string;
-  kind: "Talk" | "Project";
+  kind: "Talk" | "Project" | "Article";
+  href?: string; // external link; otherwise /projects/<slug>
   where: string;
   desc: string;
   color: string;
@@ -16,6 +17,15 @@ export const PROJECTS: Project[] = [
     where: "AI in Finance Summit, Chicago",
     desc: "When one AI agent is not enough: the limits of a single agent, four multi-agent patterns, and why the agent that builds should not be the one that validates.",
     color: "#2e3a7a",
+  },
+  {
+    slug: "anomaly-detection-visualization",
+    title: "Navigating Anomaly Detection Through the Lens of Visualization",
+    kind: "Article",
+    where: "Medium",
+    desc: "How visualizing the data helps find and explain anomalies.",
+    color: "#7a2e3b",
+    href: "https://medium.com/@harkiratkang96/navigating-anomaly-detection-through-the-lens-of-visualization-861650041f5f",
   },
 ];
 

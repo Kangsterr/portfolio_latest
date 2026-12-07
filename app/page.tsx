@@ -4,7 +4,7 @@ import InterviewPrep from "@/components/InterviewPrep";
 import Projects from "@/components/Projects";
 
 const teasers = [
-  { label: "Projects", title: "Projects and talks.", body: "Starting with my AI in Finance Summit talk on multi-agent systems, with the full slides.", go: "View projects →", href: "#projects" },
+  { label: "Projects", title: "Projects and talks.", body: "My AI in Finance Summit talk on multi-agent systems, with the full slides, and writing on anomaly detection.", go: "View projects →", href: "#projects" },
   { label: "Data science foundations", title: "What I wish I'd had.", body: "Material on machine learning (25 topics), deep learning (26), statistics (22) and A/B testing (13), plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
   { label: "Resume", title: "The one-page version.", body: "Quant research at JPMorgan Chase, analytics and data science at AWS, and an M.S. in Business Analytics from UT Dallas.", go: "Read resume →" },
 ];

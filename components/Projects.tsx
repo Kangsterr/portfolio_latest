@@ -14,15 +14,17 @@ export default function Projects() {
           <ul>
             {PROJECTS.map((p) => (
               <li key={p.slug}>
-                <a href={`/projects/${p.slug}`}>
+                <a href={p.href ?? `/projects/${p.slug}`} {...(p.href ? { target: "_blank", rel: "noopener" } : {})}>
                   <span className="ds-top">
                     <span className="ds-ic" style={{ background: p.color }} aria-hidden="true">
                       <svg viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                        <rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M12 16v4M8 20h8" />
+                        {p.kind === "Article"
+                          ? <><path d="M6 3h9l3 3v15H6z" /><path d="M9 10h6M9 14h6M9 18h4" /></>
+                          : <><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M12 16v4M8 20h8" /></>}
                       </svg>
                     </span>
                     <b>{p.title}</b>
-                    <small>{p.kind}</small>
+                    <small>{p.kind}{p.href ? " ↗" : ""}</small>
                   </span>
                   <span className="ds-desc">{p.where}. {p.desc}</span>
                 </a>
