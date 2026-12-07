@@ -353,3 +353,17 @@ a.obj.ticket { color: inherit; text-decoration: none; }
 .ds-ic { width: 1.6rem; height: 1.6rem; border-radius: 6px; display: grid; place-items: center; flex: none; }
 .ds-ic svg { width: 1rem; height: 1rem; }
 .ds-desc { color: var(--muted); font-size: .95rem; line-height: 1.6; }
+
+/* Project pages */
+.project-page { padding-block: 2rem 3.5rem; max-width: 60rem; }
+.project-page h1 { font-weight: 500; font-size: clamp(1.8rem, 4.5vw, 2.5rem); letter-spacing: -.02em; margin: 0; line-height: 1.15; text-wrap: balance; }
+.project-page .crumb { display: inline-block; margin-bottom: 1.2rem; }
+.project-page .note-summary { max-width: 44rem; font-size: 1.02rem; }
+.project-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 0 0 1.4rem; }
+.project-points div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; display: flex; flex-direction: column; gap: .3rem; }
+.project-points b { font-weight: 500; }
+.project-points span { color: var(--muted); font-size: .88rem; }
+@media (max-width: 760px) { .project-points { grid-template-columns: 1fr; } }
+.slides { display: grid; gap: 1.2rem; margin-top: 1.6rem; }
+.slides figure { margin: 0; }
+.slides img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); background: #fff; }

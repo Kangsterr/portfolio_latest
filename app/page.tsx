@@ -1,9 +1,10 @@
 import Hero from "@/components/Hero";
 import CareerChart from "@/components/CareerChart";
 import InterviewPrep from "@/components/InterviewPrep";
+import Projects from "@/components/Projects";
 
 const teasers = [
-  { label: "Projects", title: "Recipes and experiments.", body: "End-to-end projects with the question, the data, the model and what it changed.", go: "View all →" },
+  { label: "Projects", title: "Projects and talks.", body: "Starting with my AI in Finance Summit talk on multi-agent systems, with the full slides.", go: "View projects →", href: "#projects" },
   { label: "Data science foundations", title: "What I wish I'd had.", body: "Material on machine learning (25 topics), deep learning (26), statistics (22) and A/B testing (13), plus a Python cheatsheet and 29 practice problems with solutions.", go: "Start studying →", href: "#prep" },
   { label: "Resume", title: "The one-page version.", body: "Quant research at JPMorgan Chase, analytics and data science at AWS, and an M.S. in Business Analytics from UT Dallas.", go: "Read resume →" },
 ];
@@ -16,7 +17,7 @@ export default function Home() {
           <a className="brand" href="#top">Harkirat Kaur</a>
           <ul>
             <li><a href="#career">Career</a></li>
-            <li><a href="#explore">Projects</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#prep">Data science foundations</a></li>
           </ul>
           <a className="pill" href="#explore">Resume</a>
@@ -36,6 +37,8 @@ export default function Home() {
           <CareerChart />
         </div>
       </section>
+
+      <Projects />
 
       <InterviewPrep />
 
