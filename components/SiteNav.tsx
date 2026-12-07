@@ -8,7 +8,7 @@ export default function SiteNav() {
           <li><a href="/#projects">Projects</a></li>
           <li><a href="/#prep">Data science foundations</a></li>
         </ul>
-        <a className="pill" href="/#explore">Resume</a>
+        <a className="pill" href="/#career">Resume</a>
       </div>
     </nav>
   );
