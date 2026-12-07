@@ -235,8 +235,8 @@ footer .hand { font-family: var(--hand); font-size: 1.3rem; color: var(--ink); }
 
 /* ---- layout options (9 cards) ---- */
 .desk.lb .badge.jpm { left: 5%; top: 2%; } .desk.lb .badge.aws { left: calc(5% + 126px); top: 4%; }
-.desk.lb .cell { left: 38%; top: 3%; } .desk.lb .polaroid { right: 4%; left: auto; top: 1%; }
-.desk.lb .photo { left: 3%; top: 50%; } .desk.lb .cork { right: 3%; left: auto; top: 44%; }
+.desk.lb .cell { left: 38%; top: 3%; } .desk.lb .photo { right: 4%; left: auto; top: 4%; }
+.desk.lb .polaroid { left: 3%; right: auto; top: 46%; } .desk.lb .cork { right: 3%; left: auto; top: 44%; }
 .desk.lb .sticky { left: 23%; top: 76%; } .desk.lb .ticket { left: 45%; right: auto; top: 78%; } .desk.lb .stamp { right: 5%; left: auto; top: 77%; }
 @media (max-width: 900px) { .desk.lb .obj.obj.obj { left: auto; right: auto; top: auto; } }
 
