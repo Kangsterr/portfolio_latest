@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="desk lb play play-a">
         <div className="center">
           <h1>Harkirat Kaur</h1>
-          <p className="tagline">I build models and analytics that move real money: $100M+ in business value so far.</p>
+          <p className="tagline">Full-stack data scientist with 6+ years of product analytics, machine learning and engineering experience, specializing in end-to-end pipelines, A/B experimentation and impact analysis. Strong track record of partnering with product and engineering teams to launch data-driven features and streamline operations. Generated over $100M in total business value through revenue growth and cost optimization.</p>
           <p className="sub">quant research · machine learning · product analytics</p>
         </div>
 

@@ -54,7 +54,7 @@ nav ul a:hover { color: var(--ink); }
 .desk { position: relative; height: 620px; margin-top: .5rem; }
 .center { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -42%); text-align: center; width: min(32rem, 90%); z-index: 2; }
 h1 { font-family: var(--hand); font-weight: 500; font-size: clamp(3rem, 7vw, 5rem); line-height: .95; margin: 0; letter-spacing: -.01em; }
-.tagline { margin: .6rem 0 0; color: var(--ink); font-size: 1.02rem; }
+.tagline { margin: .6rem auto 0; color: var(--ink); font-size: .92rem; line-height: 1.5; max-width: 30rem; text-wrap: pretty; }
 .sub { margin: .35rem 0 0; color: var(--muted); font-family: var(--mono); font-size: .78rem; }
 
 .obj { position: absolute; transform: rotate(var(--r, 0deg)); transition: transform .25s ease; z-index: 1; }
@@ -234,7 +234,7 @@ footer .hand { font-family: var(--hand); font-size: 1.3rem; color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .desk.play .obj { animation: none; } }
 
 /* ---- layout options (9 cards): three tidy rows around the name ---- */
-.desk.lb { height: 600px; }
+.desk.lb { height: 700px; }
 .desk.lb .badge.jpm { left: 6%; top: 1%; } .desk.lb .badge.aws { left: calc(6% + 128px); top: 3%; }
 .desk.lb .cell { left: 38%; top: 4%; } .desk.lb .photo { right: 6%; left: auto; top: 4%; }
 .desk.lb .polaroid { left: 2%; right: auto; top: 40%; } .desk.lb .cork { right: 2%; left: auto; top: 42%; }
