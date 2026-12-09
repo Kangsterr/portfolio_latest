@@ -54,11 +54,11 @@ export default function Hero() {
         </a>
 
 
-        <div className="obj cork" aria-label="Pinned charts" style={{ ["--i" as string]: 4 }}>
-          <div className="c1"><svg viewBox="0 0 60 40"><rect x="6" y="22" width="8" height="14" fill="var(--b2)" /><rect x="18" y="12" width="8" height="24" fill="var(--b3)" /><rect x="30" y="18" width="8" height="18" fill="var(--b2)" /><rect x="42" y="6" width="8" height="30" fill="var(--b4)" /></svg></div>
-          <div className="c2"><svg viewBox="0 0 60 40"><polyline points="4,32 14,26 24,28 34,16 44,18 56,6" fill="none" stroke="var(--accent)" strokeWidth="2.5" /></svg></div>
-          <div className="c3"><svg viewBox="0 0 60 40"><path d="M4 36 C 18 36, 22 4, 30 4 S 42 36, 56 36" fill="var(--b1)" stroke="var(--b3)" strokeWidth="2" /></svg></div>
-          <div className="c4"><svg viewBox="0 0 60 40"><circle cx="30" cy="20" r="15" fill="var(--b1)" /><path d="M30 20 L30 5 A15 15 0 0 1 44 25 Z" fill="var(--b4)" /></svg></div>
+        <div className="obj cork aws-board" aria-label="AWS services I work with" style={{ ["--i" as string]: 4 }}>
+          <div><span className="svc" style={{ background: "#7aa116" }}><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.5" /><path d="M5 6l1.6 12c.2 1.2 2.6 2 5.4 2s5.2-.8 5.4-2L19 6" /></svg></span><b>S3</b></div>
+          <div><span className="svc" style={{ background: "#ed7100" }}><svg viewBox="0 0 24 24"><path d="M6 20l5.5-10M8 4h2.5L18 20" /></svg></span><b>Lambda</b></div>
+          <div><span className="svc" style={{ background: "#01a88d" }}><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2" /><circle cx="6" cy="17" r="2" /><circle cx="18" cy="12" r="2" /><path d="M8 7.8l8 3.4M8 16.2l8-3.4M6 9v6" /></svg></span><b>SageMaker</b></div>
+          <div><span className="svc" style={{ background: "#8c4fff" }}><svg viewBox="0 0 24 24"><path d="M4 5h16l-6 7v6l-4 2v-8z" /></svg></span><b>Glue</b></div>
         </div>
 
 
