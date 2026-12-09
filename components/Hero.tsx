@@ -55,10 +55,10 @@ export default function Hero() {
 
 
         <div className="obj cork aws-board" aria-label="AWS services I work with" style={{ ["--i" as string]: 4 }}>
-          <div><span className="svc" style={{ background: "#7aa116" }}><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.5" /><path d="M5 6l1.6 12c.2 1.2 2.6 2 5.4 2s5.2-.8 5.4-2L19 6" /></svg></span><b>S3</b></div>
-          <div><span className="svc" style={{ background: "#ed7100" }}><svg viewBox="0 0 24 24"><path d="M6 20l5.5-10M8 4h2.5L18 20" /></svg></span><b>Lambda</b></div>
-          <div><span className="svc" style={{ background: "#01a88d" }}><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2" /><circle cx="6" cy="17" r="2" /><circle cx="18" cy="12" r="2" /><path d="M8 7.8l8 3.4M8 16.2l8-3.4M6 9v6" /></svg></span><b>SageMaker</b></div>
-          <div><span className="svc" style={{ background: "#8c4fff" }}><svg viewBox="0 0 24 24"><path d="M4 5h16l-6 7v6l-4 2v-8z" /></svg></span><b>Glue</b></div>
+          <div><img className="svc" src="/images/aws/s3.svg" alt="" width="28" height="28" /><b>S3</b></div>
+          <div><img className="svc" src="/images/aws/lambda.svg" alt="" width="28" height="28" /><b>Lambda</b></div>
+          <div><img className="svc" src="/images/aws/sagemaker.svg" alt="" width="28" height="28" /><b>SageMaker</b></div>
+          <div><img className="svc" src="/images/aws/glue.svg" alt="" width="28" height="28" /><b>Glue</b></div>
         </div>
 
 
