@@ -396,3 +396,4 @@ a.obj.ticket { color: inherit; text-decoration: none; }
 .resume-skills li { font-size: .82rem; padding: .2rem .65rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
 @media (max-width: 600px) { .resume-role-top, .resume-co { flex-wrap: wrap; } .resume-co small, .resume-role-top small { margin-left: 0; width: 100%; } }
 .resume-role li a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: 2px; }
+.section-intro { margin: .6rem 0 0; color: var(--muted); font-size: .98rem; line-height: 1.55; max-width: 36rem; }

@@ -67,6 +67,7 @@ export default function InterviewPrep() {
           <div>
             <p className="label">Data science foundations</p>
             <h2>Material and practice for data science interviews.</h2>
+            <p className="section-intro">Years of my own data science interview prep, curated into one place: math, statistics, ML and experimentation, with notebooks to practice on.</p>
           </div>
           <a className="repo-link" href="https://github.com/Kangsterr/Data-science-Interview-prep">View repo on GitHub →</a>
         </div>
