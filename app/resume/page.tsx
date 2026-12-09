@@ -29,7 +29,7 @@ export default function Page() {
             <p className="label">Resume</p>
             <h1>Harkirat Kaur</h1>
             <p className="resume-contact">
-              <a href="mailto:karhark96@gmail.com">karhark96@gmail.com</a> · <a href="https://www.linkedin.com/in/harkiratkaur/">LinkedIn</a> · Dallas, TX
+              <a href="tel:+14693802642">(469) 380-2642</a> · <a href="mailto:karhark96@gmail.com">karhark96@gmail.com</a> · <a href="https://www.linkedin.com/in/harkiratkaur/">LinkedIn</a> · Dallas, TX
             </p>
           </div>
           <a className="repo-link" href="/files/harkirat-kaur-resume.pdf" download>Download PDF ↓</a>
