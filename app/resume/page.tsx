@@ -8,8 +8,15 @@ export const metadata: Metadata = {
 };
 
 // **bold** in bullet text becomes <b>
-function Rich({ text }: { text: string }) {
+// [label](url) becomes a link
+function Bold({ text }: { text: string }) {
   return <>{text.split(/(\*\*[^*]+\*\*)/).map((p, i) => (p.startsWith("**") ? <b key={i}>{p.slice(2, -2)}</b> : p))}</>;
+}
+function Rich({ text }: { text: string }) {
+  return <>{text.split(/(\[[^\]]+\]\([^)]+\))/).map((p, i) => {
+    const m = p.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    return m ? <a key={i} href={m[2]} target="_blank" rel="noopener"><Bold text={m[1]} /></a> : <Bold key={i} text={p} />;
+  })}</>;
 }
 
 export default function Page() {

@@ -17,10 +17,10 @@ export const JOBS: Job[] = [
         dates: "Aug 2025 – Present",
         bullets: [
           "Working within the WCR Quantitative Research group to support regulatory modeling (CCAR, CECL).",
-          "Architected and shipped a centralized data catalog web app supporting **160+ datasets**; designed data schemas and built automated ETL parsing pipelines with monthly refresh cycles, enabling scalable self-serve analytics adoption.",
+          "Architected and shipped a centralized [data catalog web app](https://confluence.prod.aws.jpmchase.net/confluence/spaces/QRDATA/pages/6318164300/WCR+Data+App+Documentation) supporting **160+ datasets**; designed data schemas and built automated ETL parsing pipelines with monthly refresh cycles, enabling scalable self-serve analytics adoption.",
           "Used context engineering to iteratively refine **LLM** prompts for accurate regulatory data definitions for **~2,000 attributes**.",
           "Building skills and instructions to automate day-to-day tasks across teams, reducing manual effort weekly.",
-          "Built a **code review nudge** bot that sends code review notifications with an LLM summary to Teams groups, speeding up review cycles.",
+          "Built a [**code review nudge**](https://confluence.prod.aws.jpmchase.net/confluence/spaces/QRDATA/pages/6576688817/Code+Review+Nudge) bot that sends code review notifications with an LLM summary to Teams groups, speeding up review cycles.",
           "Leading data governance processes across Quantitative Research, establishing standards for data quality, sourcing and distribution, improving data quality for loan portfolios affecting **$300B+** in exposure.",
           "Working on BCBS 239 for WCR. Built data lineage, data quality controls, reconciliation and validation checks across risk pipelines so that CCAR, CECL and IFRS 9 risk outputs are accurate, traceable and delivered on time.",
         ],
