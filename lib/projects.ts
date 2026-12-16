@@ -11,6 +11,15 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: "pdf-extraction-llm",
+    title: "PDF Extraction Using an LLM",
+    kind: "Project",
+    where: "Personal project",
+    desc: "Pulling 8 facts out of long, scanned UK charity reports and proving where each was found: hand-written regex rules (F1 0.764) against Claude reading the whole report in one call (F1 0.897), with a live demo.",
+    color: "#2e6b4f",
+    href: "https://kangsterr.github.io/PDF_extraction_using_LLM/",
+  },
+  {
     slug: "beyond-chatbots",
     title: "Beyond Chatbots: Parallelizing Agents for Speed and Scale",
     kind: "Talk",
