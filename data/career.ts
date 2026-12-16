@@ -1,5 +1,5 @@
-// Career timeline shown in the "Career progression" chart.
-// end: null means the current role. stage picks the bar colour and legend group.
+// Career timeline shown as list tiles in the Career section (components/Career.tsx).
+// end: null means the current role. stage 0 = education.
 export type Role = { role: string; org: string; start: string; end: string | null; stage: number };
 
 export const roles: Role[] = [
