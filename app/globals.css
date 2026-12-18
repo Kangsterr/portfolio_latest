@@ -239,7 +239,10 @@ footer .hand { font-family: var(--hand); font-size: 1.3rem; color: var(--ink); }
 .desk.lb .cell { left: 38%; top: 4%; } .desk.lb .photo { right: 6%; left: auto; top: 4%; }
 .desk.lb .polaroid { left: 2%; right: auto; top: 40%; } .desk.lb .cork { right: 2%; left: auto; top: 42%; }
 .desk.lb .sticky { left: 16%; top: 76%; } .desk.lb .ticket { left: 39%; right: auto; top: 79%; } .desk.lb .stamp { right: 15%; left: auto; top: 76%; }
-@media (max-width: 900px) { .desk.lb .obj.obj.obj { left: auto; right: auto; top: auto; } }
+@media (max-width: 900px) {
+  .desk.lb { height: auto; }
+  .desk.lb .obj.obj.obj { left: auto; right: auto; top: auto; }
+}
 
 /* interview prep */
 .prep-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
