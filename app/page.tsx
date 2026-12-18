@@ -1,5 +1,5 @@
 import Hero from "@/components/Hero";
-import CareerChart from "@/components/CareerChart";
+import Career from "@/components/Career";
 import InterviewPrep from "@/components/InterviewPrep";
 import Projects from "@/components/Projects";
 
@@ -29,7 +29,7 @@ export default function Home() {
               <h2>Career progression.</h2>
             </div>
           </div>
-          <CareerChart />
+          <Career />
         </div>
       </section>
 
