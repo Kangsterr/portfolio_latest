@@ -393,7 +393,7 @@ a.obj.ticket { color: inherit; text-decoration: none; }
 .intro-eyebrow { margin: 0 0 .6rem; font-family: var(--mono); font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .intro h1 { font-family: var(--sans); font-weight: 600; font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1; letter-spacing: -.03em; margin: 0; }
 .intro h1 span { font-family: var(--hand); font-weight: 500; font-size: 1.12em; letter-spacing: 0; color: #6b3a1d; }
-.intro-lead { margin: 1rem 0 .4rem; font-size: 1.25rem; font-weight: 600; line-height: 1.35; }
+.intro-lead { margin: 1.1rem 0 .9rem; font-size: 1.12rem; font-weight: 500; line-height: 1.5; max-width: 38rem; text-wrap: pretty; }
 .intro-bio p { margin: 0 0 .8rem; color: #45423e; font-size: .97rem; line-height: 1.6; max-width: 38rem; text-wrap: pretty; }
 .intro-cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.4rem; }
 .btn { display: inline-flex; align-items: center; gap: .4rem; text-decoration: none; padding: .7rem 1.25rem; border-radius: 999px; font-size: .9rem; font-weight: 500; transition: transform .15s ease; }

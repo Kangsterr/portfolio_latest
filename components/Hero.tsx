@@ -11,11 +11,10 @@ export default function Hero() {
       <div className="intro-text">
         <p className="intro-eyebrow">Full-stack data scientist · JPMorgan Chase</p>
         <h1>Harkirat <span>Kaur</span></h1>
-        <p className="intro-lead">I&apos;m a full-stack data scientist.</p>
+        <p className="intro-lead">I&apos;m a full-stack data scientist at JPMorgan Chase within the quant research team, building AI solutions in the data governance space. Before that I spent five years at AWS, working closely with product leaders for EC2, Containers and other services, turning usage data into insights that guided growth strategy and future launches, generating $100M+ in business value.</p>
         <div className="intro-bio">
           <p>I&apos;ve worked across product analytics, machine learning, data engineering and web app development, and lately I&apos;ve been building agentic AI solutions. I&apos;ve always been drawn to new problems, which is how I ended up with such a broad range of data and ML experience.</p>
           <p>Along the way I found what I enjoy most: working closely with business leaders and helping them understand the state of the business, whether that takes an ML model, a deep-dive analysis, a dashboard, or a pipeline that brings in feature-level usage data. I also enjoy making my own team run better. I&apos;ve led several efforts to cut operational overhead, such as handling ad hoc requests, speeding up code review cycles and building notifications that replace manual work.</p>
-          <p>I&apos;m currently at JPMorgan Chase, building AI solutions in the data governance space. Before that I spent over five years at AWS, working closely with product leaders for EC2, Containers and other services, turning usage data into insights that guided growth strategy and future launches.</p>
         </div>
         <div className="intro-cta">
           <a className="btn btn-solid" href="/resume">View resume <span aria-hidden="true">→</span></a>
