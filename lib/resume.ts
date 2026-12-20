@@ -1,7 +1,7 @@
 // Web version of the resume at /resume. The PDF lives in public/files/harkirat-kaur-resume.pdf.
 // Keep both in sync when the resume changes. Phone number stays off the site.
 export const SUMMARY =
-  "Full-stack data scientist with 6+ years of product analytics and machine learning experience, specializing in end-to-end pipelines, A/B experimentation, data modeling and impact analysis. Strong track record of partnering with product and engineering teams to launch data-driven features and streamline operations. Generated over $100M in total business value through revenue growth and cost optimization.";
+  "Full-stack data scientist with 6+ years of product analytics and machine learning experience, specializing in end-to-end pipelines, A/B experimentation, data modeling and impact analysis. Strong track record of partnering with product and engineering teams to launch data-driven features and streamline operations. Delivered over $100M in total business value through revenue growth and cost optimization.";
 
 export type Role = { title: string; dates: string; bullets: string[] };
 export type Job = { company: string; place: string; color: string; roles: Role[] };
@@ -20,7 +20,7 @@ export const JOBS: Job[] = [
           "Architected and shipped a centralized [data catalog web app](https://confluence.prod.aws.jpmchase.net/confluence/spaces/QRDATA/pages/6318164300/WCR+Data+App+Documentation) supporting **160+ datasets**; designed data schemas and built automated ETL parsing pipelines with monthly refresh cycles, enabling scalable self-serve analytics adoption.",
           "Used context engineering to iteratively refine **LLM** prompts for accurate regulatory data definitions for **~2,000 attributes**.",
           "Building skills and instructions to automate day-to-day tasks across teams, reducing manual effort weekly.",
-          "Built a [**code review nudge**](https://confluence.prod.aws.jpmchase.net/confluence/spaces/QRDATA/pages/6576688817/Code+Review+Nudge) bot that sends code review notifications with an LLM summary to Teams groups, speeding up review cycles.",
+          "Deployed a [**code review nudge**](https://confluence.prod.aws.jpmchase.net/confluence/spaces/QRDATA/pages/6576688817/Code+Review+Nudge) bot that sends code review notifications with an LLM summary to Teams groups, speeding up review cycles by **4 hours** weekly.",
           "Leading data governance processes across Quantitative Research, establishing standards for data quality, sourcing and distribution, improving data quality for loan portfolios affecting **$300B+** in exposure.",
           "Working on BCBS 239 for WCR. Built data lineage, data quality controls, reconciliation and validation checks across risk pipelines so that CCAR, CECL and IFRS 9 risk outputs are accurate, traceable and delivered on time.",
         ],
@@ -49,7 +49,7 @@ export const JOBS: Job[] = [
         dates: "Nov 2020 – Dec 2022",
         bullets: [
           "Created the first end-to-end data ingestion pipeline to ingest DynamoDB JSON data using **PySpark** and AWS Glue, providing insights into features for AWS services. The ingestion template is now adopted by **4+ teams** across the org.",
-          "Led the revamp of legacy ETL code, reducing processing time by 30 hours and improving overall efficiency by **43%**.",
+          "Led the revamp of legacy ETL code, reducing processing time by 30 hours weekly and improving overall efficiency by **43%**.",
           "Implemented Lambda Python scripts for automated ETL and report notifications, reducing on-call monitoring time by **18%**.",
         ],
       },
