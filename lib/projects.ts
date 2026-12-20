@@ -15,7 +15,7 @@ export const PROJECTS: Project[] = [
     title: "PDF Extraction using LLM",
     kind: "Project",
     where: "Live demo",
-    desc: "Can an LLM find 8 facts in a long, scanned charity report, and show where it found them? Tested on 440 reports against hand-written rules.",
+    desc: "A PDF extraction pipeline that pulls 8 key facts from long, scanned charity reports. It explores several methods, from regex rules to different LLM approaches, and compares their accuracy, cost and latency across 2,000+ reports.",
     color: "#1f5a4c",
   },
   {
