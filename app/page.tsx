@@ -39,7 +39,6 @@ export default function Home() {
 
       <footer>
         <div className="wrap">
-          <span className="hand">Let&apos;s find the signal together.</span>
           <span><a href="https://www.linkedin.com/in/harkiratkaur/">LinkedIn</a> · karhark96@gmail.com · Dallas, TX</span>
         </div>
       </footer>

@@ -200,7 +200,6 @@ h2 { font-weight: 500; font-size: clamp(1.6rem, 3.4vw, 1.9rem); letter-spacing: 
 @media (max-width: 760px) { .teasers { grid-template-columns: 1fr; } }
 
 footer .wrap { padding-block: 2rem 3rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
-footer .hand { font-family: var(--hand); font-size: 1.3rem; color: var(--ink); }
 
 /* ---- drop-in options ---- */
 .desk.play .obj { animation-duration: .75s; animation-fill-mode: backwards; animation-delay: calc(var(--i) * 140ms + 150ms); }
