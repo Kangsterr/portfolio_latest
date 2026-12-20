@@ -13,7 +13,7 @@ export const JOBS: Job[] = [
     color: "#7a4a2a",
     roles: [
       {
-        title: "Quantitative Analytics Manager, Vice President",
+        title: "Quantitative Research VP",
         dates: "Aug 2025 – Present",
         bullets: [
           "Working within the WCR Quantitative Research group to support regulatory modeling (CCAR, CECL).",
