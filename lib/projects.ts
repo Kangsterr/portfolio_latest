@@ -31,7 +31,7 @@ export const PROJECTS: Project[] = [
     title: "Navigating Anomaly Detection Through the Lens of Visualization",
     kind: "Article",
     where: "Medium",
-    desc: "How visualizing the data helps find and explain anomalies.",
+    desc: "Compares ML approaches to anomaly detection, then uses visualization to connect the flagged anomalies to what actually happened in the business.",
     color: "#7a2e3b",
     href: "https://medium.com/@harkiratkang96/navigating-anomaly-detection-through-the-lens-of-visualization-861650041f5f",
   },
