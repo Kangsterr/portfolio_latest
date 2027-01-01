@@ -35,6 +35,15 @@ export const PROJECTS: Project[] = [
     color: "#7a2e3b",
     href: "https://medium.com/@harkiratkang96/navigating-anomaly-detection-through-the-lens-of-visualization-861650041f5f",
   },
+  {
+    slug: "holiday-card-maker",
+    title: "Personalized Holiday Card Maker",
+    kind: "Project",
+    where: "Live app",
+    desc: "Turns a WhatsApp chat and a few photos into an animated holiday card. Claude picks out the funny and sweet moments, and you choose a template, edit any line and save it as a video or picture to send.",
+    color: "#a3402f",
+    href: "https://claude.ai/artifact/JrC3y3LJYBKNX5YMgWpcGi",
+  },
 ];
 
 export const SLIDES = [
